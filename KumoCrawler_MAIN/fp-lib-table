@@ -1,4 +1,5 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "KumoCrawler") (type "KiCad") (uri "C:/Users/Alexander Gabriel/Documents/Projects Semicon/KumoCrawler_Hardware/shared_libs/KumoCrawler.pretty") (options "") (descr ""))
+	(lib (name "RASPBERRY_PI_ZERO_2_W") (type "KiCad") (uri "C:/Users/Alexander Gabriel/Documents/ProjectsSemicon/KumoCrawler_Hardware/shared_libs/RASPBERRY_PI_ZERO_2_W") (options "") (descr ""))
 )
